@@ -7,13 +7,13 @@
 }:
 stdenv.mkDerivation {
   pname = "tatami";
-  version = "0-unstable-2026-11-16";
+  version = "0-unstable-2026-11-25";
 
   src = fetchFromGitHub {
     owner = "gakonst";
     repo = "tatami";
-    rev = "5844cf51dc92a02ade565046ecbd2879f7859ab2";
-    hash = "sha256-PeqdygLg2aSIewovBn71SRPeRCeu3wZeeDVmqR9geRk=";
+    rev = "5a510c75b22921e293e8c1e17e92d2d5e7e7021d";
+    hash = "sha256-tFmlL5HvimTiWAqNXzIqPGefBGr/z8BGNK0FUqoGdW0=";
   };
 
   patches = [
