@@ -60,13 +60,6 @@
         username = "aashishsharma";
         system = "aarch64-darwin";
       };
-
-      Aashishs-Work-MacBook-Pro = systems.mkDarwinSystem {
-        hostname = "aashishs-work-macbook-pro";
-        username = "aashishsharmawork";
-        system = "aarch64-darwin";
-        isWork = true;
-      };
     };
 
     nixosConfigurations = {

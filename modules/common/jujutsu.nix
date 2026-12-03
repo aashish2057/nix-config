@@ -1,8 +1,4 @@
-{
-  isWork,
-  system,
-  ...
-}: {
+{...}: {
   home-manager.sharedModules = [
     {
       programs.jujutsu = {
@@ -12,10 +8,7 @@
           snapshot.auto-update-stale = true;
           user = {
             name = "aashish2057";
-            email =
-              if isWork
-              then "aashish.sharma@gocrisp.com"
-              else "aashish2057@gmail.com";
+            email = "aashish2057@gmail.com";
           };
           signing = {
             behavior = "own";

@@ -1,4 +1,4 @@
-{isWork, ...}: {
+{...}: {
   home-manager.sharedModules = [
     {
       programs.git = {
@@ -7,10 +7,7 @@
         settings = {
           user = {
             name = "aashish2057";
-            email =
-              if isWork
-              then "aashish.sharma@gocrisp.com"
-              else "aashish2057@gmail.com";
+            email = "aashish2057@gmail.com";
           };
           push.autoSetupRemote = true;
           pull.rebase = true;

@@ -14,11 +14,10 @@
     hostname,
     username,
     system,
-    isWork ? false,
   }:
     nix-darwin.lib.darwinSystem {
       specialArgs = {
-        inherit username self system isWork mnw nvim-nightly;
+        inherit username self system mnw nvim-nightly;
         homedir = "/Users/${username}";
       };
       modules = [
@@ -37,11 +36,10 @@
     hostname,
     username,
     system,
-    isWork ? false,
   }:
     nixpkgs.lib.nixosSystem {
       specialArgs = {
-        inherit username hostname system isWork mnw nvim-nightly rex nixvirt bootvine;
+        inherit username hostname system mnw nvim-nightly rex nixvirt bootvine;
         homedir = "/home/${username}";
       };
       modules = [

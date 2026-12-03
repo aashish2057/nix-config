@@ -1,8 +1,4 @@
-{
-  lib,
-  isWork,
-  ...
-}: {
+{...}: {
   programs.fish.enable = true;
 
   home-manager.sharedModules = [
@@ -15,16 +11,12 @@
               fish_add_path --move --path $REX_BIN_DIR
           end
         '';
-        interactiveShellInit =
-          ''
-            set -g fish_greeting
-            set -g fish_autocd 1
-            source (COMPLETE=fish jj | psub)
-            fish_add_path ~/.npm-global/bin
-          ''
-          + lib.optionalString isWork ''
-            direnv hook fish | source
-          '';
+        interactiveShellInit = ''
+          set -g fish_greeting
+          set -g fish_autocd 1
+          source (COMPLETE=fish jj | psub)
+          fish_add_path ~/.npm-global/bin
+        '';
       };
     }
   ];

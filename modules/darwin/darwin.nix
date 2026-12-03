@@ -3,7 +3,6 @@
   lib,
   pkgs,
   system,
-  isWork,
   username,
   ...
 }: {
@@ -32,17 +31,12 @@
         show-recents = false;
         tilesize = 31;
         wvous-br-corner = 1;
-        persistent-apps =
-          [
-            "/Applications/Helium.app"
-            "/Applications/Rex Beta.app"
-            "/Applications/Obsidian.app"
-            "/Users/${username}/Applications/Home Manager Apps/T3 Code (Beta).app"
-          ]
-          ++ lib.optionals isWork [
-            "/Applications/Slack.app"
-            "/Applications/zoom.us.app"
-          ];
+        persistent-apps = [
+          "/Applications/Helium.app"
+          "/Applications/Rex Beta.app"
+          "/Applications/Obsidian.app"
+          "/Users/${username}/Applications/Home Manager Apps/T3 Code (Beta).app"
+        ];
       };
       finder = {
         AppleShowAllExtensions = true;

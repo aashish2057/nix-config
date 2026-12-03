@@ -2,7 +2,6 @@
   pkgs,
   lib,
   username,
-  isWork,
   ...
 }: {
   home-manager.users.${username} = {
@@ -43,24 +42,6 @@
           pkgs.btop
           pkgs.gcc
           pkgs.gnumake
-        ]
-        ++ lib.optionals isWork [
-          pkgs.direnv
-          pkgs.lazydocker
-          pkgs.azure-cli
-          pkgs.kubectl
-          pkgs.kubelogin
-          pkgs.k9s
-          pkgs.terraform
-          pkgs.mprocs
-          pkgs.kubernetes-helm
-          pkgs.uv
-          pkgs.ngrok
-          pkgs.docker
-          (pkgs.google-cloud-sdk.withExtraComponents [pkgs.google-cloud-sdk.components.cloud-run-proxy])
-          pkgs.caddy
-          pkgs.mkcert
-          pkgs._1password-cli
         ];
     };
   };
