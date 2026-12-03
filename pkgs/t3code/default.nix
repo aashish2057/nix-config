@@ -12,21 +12,21 @@
   writableTmpDirAsHomeHook,
 }: let
   pname = "t3code";
-  version = "0.1.12";
+  version = "0.1.13";
   repo = "https://github.com/pingdotgg/t3code";
 
   sourceMap = {
     x86_64-linux = {
       file = "T3-Code-x86_64.AppImage";
-      hash = "sha256-ZrkVUVcd9tKbVctZApXt9BHP+WyVqP6z9Bw8pZXXIuI=";
+      hash = "sha256-2sG76ek8Gl+wlCMyvvqZhZf2oIYjKod2bvXYI1pE9W0=";
       server = {
         file = "t3-${version}-linux-x64.tar.gz";
-        hash = "sha256-m6PbRuNVT7mXD9Xt6egjwvbW9nY/QDQL1MjvawlQHFQ=";
+        hash = "sha256-ZOD4RG0/YYsVfU5aCmgIqzyL8aGz5E6rMQDlVL4F5dc=";
       };
     };
     aarch64-darwin = {
       file = "T3-Code-${version}-arm64.dmg";
-      hash = "sha256-RhNYLxjQyLpgFk5dXXebzr5Lts94JLdf6U7P4Aoh+b8=";
+      hash = "sha256-39xOh6flasEftcfsPPYI24VLPpxPdVrMdbE/JmqUePo=";
     };
   };
 
