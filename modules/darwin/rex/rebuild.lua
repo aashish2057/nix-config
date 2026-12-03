@@ -40,7 +40,7 @@ $nh build --out-link $out .; or fail "Build failed"
 # Nothing to switch if the build is the system this host runs now.
 if test (readlink -f $out) = (readlink -f /run/current-system)
   report done "Already up to date"
-  $REX_BIN_DIR/rex kill $REX_SESSION
+  $REX_BIN_DIR/rex kill $REX_BLOCK
   exit
 end
 
@@ -52,7 +52,7 @@ end
 report working "Switching"
 $nh switch --show-activation-logs .; or fail "Switch failed"
 
-$REX_BIN_DIR/rex kill $REX_SESSION
+$REX_BIN_DIR/rex kill $REX_BLOCK
 ]]
 
 local windows = {
