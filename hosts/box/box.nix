@@ -5,6 +5,7 @@
     ../../modules/linux/obsidian-headless.nix
     ../../modules/linux/t3code-server.nix
     ../../modules/linux/home-assistant.nix
+    ../../modules/linux/tree.nix
   ];
 
   system.stateVersion = "25.11";
