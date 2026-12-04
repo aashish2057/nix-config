@@ -33,7 +33,7 @@
         wvous-br-corner = 1;
         persistent-apps = [
           "/Applications/Helium.app"
-          "/Applications/Rex Beta.app"
+          "/Applications/Rex.app"
           "/Applications/Obsidian.app"
           "/Users/${username}/Applications/Home Manager Apps/T3 Code (Beta).app"
         ];
