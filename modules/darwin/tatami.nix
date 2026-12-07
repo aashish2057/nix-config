@@ -11,6 +11,7 @@ in {
 
       launchd.agents.tatami = {
         enable = true;
+        waitForNixStore = false;
         config = {
           ProgramArguments = ["${tatami}/bin/tatami" "start"];
           RunAtLoad = true;
