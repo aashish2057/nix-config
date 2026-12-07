@@ -116,6 +116,26 @@
         "type": "github"
       }
     },
+    "lookout": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796716195,
+        "narHash": "sha256-6R5gN/S5IHaNvsVzE8/f+JcOIUVTaXvRxJz8vdJhFA4=",
+        "ref": "refs/heads/main",
+        "rev": "c3ae336bed632f52cb17e05ab3472559e6ffdb9e",
+        "revCount": 7,
+        "type": "git",
+        "url": "ssh://git@github.com/aashish2057/lookout"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/aashish2057/lookout"
+      }
+    },
     "mnw": {
       "locked": {
         "lastModified": 1790357809,
@@ -245,6 +265,7 @@
       "inputs": {
         "bootvine": "bootvine",
         "home-manager": "home-manager",
+        "lookout": "lookout",
         "mnw": "mnw",
         "nix-darwin": "nix-darwin",
         "nixpkgs": "nixpkgs",

@@ -4,5 +4,6 @@
     ./homebrew.nix
     ./rex.nix
     ./tatami.nix
+    ./lookout.nix
   ];
 }

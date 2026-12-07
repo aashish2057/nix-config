@@ -36,6 +36,11 @@
       url = "git+https://codeberg.org/wvhulle/bootvine";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    lookout = {
+      url = "git+ssh://git@github.com/aashish2057/lookout";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs @ {
@@ -48,10 +53,11 @@
     rex,
     nixvirt,
     bootvine,
+    lookout,
     ...
   }: let
     systems = import ./lib/systems.nix {
-      inherit nixpkgs home-manager nix-darwin self mnw nvim-nightly rex nixvirt bootvine;
+      inherit nixpkgs home-manager nix-darwin self mnw nvim-nightly rex nixvirt bootvine lookout;
     };
   in {
     darwinConfigurations = {
