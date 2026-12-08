@@ -41,6 +41,11 @@
       url = "git+ssh://git@github.com/aashish2057/lookout";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    tree = {
+      url = "git+ssh://git@github.com/aashish2057/tree";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs @ {
@@ -54,10 +59,11 @@
     nixvirt,
     bootvine,
     lookout,
+    tree,
     ...
   }: let
     systems = import ./lib/systems.nix {
-      inherit nixpkgs home-manager nix-darwin self mnw nvim-nightly rex nixvirt bootvine lookout;
+      inherit nixpkgs home-manager nix-darwin self mnw nvim-nightly rex nixvirt bootvine lookout tree;
     };
   in {
     darwinConfigurations = {

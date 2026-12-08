@@ -9,6 +9,7 @@
   nixvirt,
   bootvine,
   lookout,
+  tree,
   ...
 }: {
   mkDarwinSystem = {
@@ -18,7 +19,7 @@
   }:
     nix-darwin.lib.darwinSystem {
       specialArgs = {
-        inherit username self system mnw nvim-nightly lookout;
+        inherit username self system mnw nvim-nightly lookout tree;
         homedir = "/Users/${username}";
       };
       modules = [

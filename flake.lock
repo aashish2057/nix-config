@@ -271,7 +271,8 @@
         "nixpkgs": "nixpkgs",
         "nixvirt": "nixvirt",
         "nvim-nightly": "nvim-nightly",
-        "rex": "rex"
+        "rex": "rex",
+        "tree": "tree"
       }
     },
     "rust-overlay": {
@@ -293,6 +294,26 @@
         "owner": "oxalica",
         "repo": "rust-overlay",
         "type": "github"
+      }
+    },
+    "tree": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1796721075,
+        "narHash": "sha256-4YeSKZW7kiqk+sMrNInCvFDs8vKUvJfJWTxb9GfiHTI=",
+        "ref": "refs/heads/main",
+        "rev": "4127196c6b3fff8c927e007372ee840591248379",
+        "revCount": 10,
+        "type": "git",
+        "url": "ssh://git@github.com/aashish2057/tree"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@github.com/aashish2057/tree"
       }
     }
   },
