@@ -1,6 +1,10 @@
 {
   lookout,
+  tree,
   pkgs,
+  lib,
+  homedir,
+  system,
   ...
 }: {
   home-manager.sharedModules = [
@@ -15,6 +19,10 @@
           hosts = {
             nixos = {};
             box = {};
+          };
+          tree = {
+            executable = lib.getExe tree.packages.${system}.default;
+            vault = "${homedir}/Dev/My Vault";
           };
         };
       };
