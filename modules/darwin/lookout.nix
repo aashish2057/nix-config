@@ -15,7 +15,7 @@
         windowManager.package = pkgs.callPackage ../../pkgs/tatami {};
         settings = {
           thisHost = "mac";
-          hiddenApps = ["com.abueammar.tinycast"];
+          hiddenApps = ["com.abueammar.tinycast" "anomaly.hex"];
           hosts = {
             nixos = {};
             box = {};
