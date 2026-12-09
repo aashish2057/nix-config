@@ -10,7 +10,6 @@
       "hex"
       "tinycast"
       "legcord"
-      "mullvad-vpn"
       "tailscale-app"
       "anki"
     ];
