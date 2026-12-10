@@ -50,7 +50,7 @@ if not sudo -nv 2>/dev/null
 end
 
 report working "Switching"
-$nh switch --show-activation-logs .; or fail "Switch failed"
+$nh switch .; or fail "Switch failed"
 
 $REX_BIN_DIR/rex kill $REX_BLOCK
 ]]
