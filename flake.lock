@@ -303,11 +303,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796822532,
-        "narHash": "sha256-BYgn44T4PZ2v4QjTJpNBuotpIZ19yM8fOISgSA0a/KQ=",
+        "lastModified": 1796903506,
+        "narHash": "sha256-iPDktESsKJtpI/HmB/ucp/TJ/9DTBlBxu2ezRR0IYFs=",
         "ref": "refs/heads/main",
-        "rev": "935601840eb7b5b42cbf850bb08ad7fe3453b036",
-        "revCount": 21,
+        "rev": "642a0c7d99484ac7ee80a4a884e7da9e16625a12",
+        "revCount": 23,
         "type": "git",
         "url": "ssh://git@github.com/aashish2057/tree"
       },
