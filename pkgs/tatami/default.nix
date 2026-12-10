@@ -7,19 +7,14 @@
 }:
 stdenv.mkDerivation {
   pname = "tatami";
-  version = "0-unstable-2026-11-25";
+  version = "0-unstable-2026-12-10";
 
   src = fetchFromGitHub {
-    owner = "gakonst";
+    owner = "aashish2057";
     repo = "tatami";
-    rev = "5a510c75b22921e293e8c1e17e92d2d5e7e7021d";
-    hash = "sha256-tFmlL5HvimTiWAqNXzIqPGefBGr/z8BGNK0FUqoGdW0=";
+    rev = "7f8a01fe33531620b3f45af87e4625919f4f9e93";
+    hash = "sha256-g8pnLl6vXQLmwp6bqGtEYRjQN5cDkKesnSnP8wiS0g4=";
   };
-
-  patches = [
-    ./mouse-follows-focus.patch
-    ./fullscreen-not-a-tab.patch
-  ];
 
   nativeBuildInputs = [zig_0_17.hook];
 
@@ -41,7 +36,7 @@ stdenv.mkDerivation {
 
   meta = {
     description = "Tiling window manager for macOS";
-    homepage = "https://github.com/gakonst/tatami";
+    homepage = "https://github.com/aashish2057/tatami";
     license = with lib.licenses; [mit asl20];
     mainProgram = "tatami";
     platforms = ["aarch64-darwin"];
