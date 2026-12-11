@@ -7,13 +7,13 @@
 }:
 stdenv.mkDerivation {
   pname = "tatami";
-  version = "0-unstable-2026-12-10";
+  version = "0-unstable-2026-12-11";
 
   src = fetchFromGitHub {
     owner = "aashish2057";
     repo = "tatami";
-    rev = "7f8a01fe33531620b3f45af87e4625919f4f9e93";
-    hash = "sha256-g8pnLl6vXQLmwp6bqGtEYRjQN5cDkKesnSnP8wiS0g4=";
+    rev = "8f5d43824b5193d2195aad6fda65b336400214ca";
+    hash = "sha256-Qm26gd+Hk6JuXZg1Uw+PAJqHkH08NhdtO4RZkIjbBzs=";
   };
 
   nativeBuildInputs = [zig_0_17.hook];
