@@ -38,6 +38,7 @@
             pkgs.vimPlugins.material-nvim
             pkgs.vimPlugins.no-neck-pain-nvim
             pkgs.vimPlugins.nvim-treesitter.withAllGrammars
+            (pkgs.callPackage ../../../pkgs/tree-sitter-asciidoc {})
             pkgs.vimPlugins.mini-icons
             pkgs.vimPlugins.mini-diff
             pkgs.vimPlugins.mini-statusline
