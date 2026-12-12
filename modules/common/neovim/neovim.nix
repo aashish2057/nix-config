@@ -52,6 +52,7 @@
             pkgs.vimPlugins.nvim-lspconfig
             pkgs.vimPlugins.fff-nvim
             pkgs.vimPlugins.noice-nvim
+            pkgs.vimPlugins.hardtime-nvim
           ];
         };
       };
