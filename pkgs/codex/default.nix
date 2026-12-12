@@ -4,15 +4,15 @@
   fetchurl,
   versionCheckHook,
 }: let
-  version = "0.175.0";
+  version = "0.177.3";
   sourceMap = {
     aarch64-darwin = {
       file = "codex-package-aarch64-apple-darwin.tar.gz";
-      hash = "sha256-uUXYiqUTxuqnu4ys+OgWIuh2U+crIFurrNiWI2IACRU=";
+      hash = "sha256-XNf8R1K3+QQ/y78Abr47xzPHFx7lzb8Rb9Q98ZSblzY=";
     };
     x86_64-linux = {
       file = "codex-package-x86_64-unknown-linux-musl.tar.gz";
-      hash = "sha256-ue5Bt5wmyDFwAYKPxt1Oows4yLGR7FOujVa/MUhnIoE=";
+      hash = "sha256-OFrSO6blyD/s09uo4B8Dsao/htGD4IKKDnr4aZ8NuFA=";
     };
   };
   sourceInfo = sourceMap.${stdenvNoCC.hostPlatform.system} or (throw "Unsupported system: ${stdenvNoCC.hostPlatform.system}");
