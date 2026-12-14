@@ -123,11 +123,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796998450,
-        "narHash": "sha256-rxA5B+5XGec3tS+7yINcZm/dPR/o+25HzzyOJQBO/Oc=",
+        "lastModified": 1797232593,
+        "narHash": "sha256-JukR7BOAnpXVFtipulExX+1F8eSykpWoUX3BNCZg6Vw=",
         "ref": "refs/heads/main",
-        "rev": "d348417b877dcf382d17b2a67444beeaf3b00ea3",
-        "revCount": 21,
+        "rev": "3252f87cc3b5c8a581bedb6915c15317bfaa3e1e",
+        "revCount": 22,
         "type": "git",
         "url": "ssh://git@github.com/aashish2057/lookout"
       },
