@@ -7,6 +7,9 @@ require("material").setup({
 		local function mode(background)
 			return { fg = editor.contrast, bg = background, bold = true }
 		end
+		local function tint(color)
+			return require("material.functions").darken(color, 0.4, colors.backgrounds.bg_blend)
+		end
 
 		return {
 			NormalFloat = { link = "Normal" },
@@ -26,6 +29,9 @@ require("material").setup({
 			BlinkPairsOrange = { link = "Comment" },
 			BlinkPairsPurple = { link = "Keyword" },
 			BlinkPairsBlue = { link = "Special" },
+
+			GitSignsAddInline = { bg = tint(colors.git.added) },
+			GitSignsDeleteInline = { bg = tint(colors.git.removed) },
 
 			MiniStatuslineFilename = { fg = editor.title, bg = editor.active, bold = true },
 			MiniStatuslineInactive = { link = "StatusLineNC" },
