@@ -40,7 +40,7 @@
             pkgs.vimPlugins.nvim-treesitter.withAllGrammars
             (pkgs.callPackage ../../../pkgs/tree-sitter-asciidoc {})
             pkgs.vimPlugins.mini-icons
-            pkgs.vimPlugins.mini-diff
+            pkgs.vimPlugins.gitsigns-nvim
             pkgs.vimPlugins.mini-statusline
             pkgs.vimPlugins.oil-nvim
             pkgs.vimPlugins.conform-nvim

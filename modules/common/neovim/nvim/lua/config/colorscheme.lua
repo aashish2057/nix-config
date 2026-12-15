@@ -1,6 +1,6 @@
 require("material").setup({
 	disable = { background = true },
-	plugins = { "blink", "mini", "noice" },
+	plugins = { "blink", "gitsigns", "mini", "noice" },
 	high_visibility = { lighter = true },
 	custom_highlights = function(colors)
 		local editor = colors.editor
