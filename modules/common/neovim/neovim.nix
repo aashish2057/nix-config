@@ -1,19 +1,18 @@
 {
   pkgs,
-  lib,
-  username,
   mnw,
   system,
   nvim-nightly,
   ...
 }: {
   home-manager.sharedModules = [
-    {
+    ({config, ...}: {
       imports = [
         mnw.homeManagerModules.mnw
       ];
+      home.packages = [config.programs.mnw.finalPackage.devMode];
       programs.mnw = {
-        enable = true;
+        enable = false;
 
         neovim = nvim-nightly.packages.${system}.default;
 
@@ -32,6 +31,7 @@
         plugins = {
           dev.config = {
             pure = ./nvim;
+            impure = "${config.home.homeDirectory}/Dev/nix-config/modules/common/neovim/nvim";
           };
 
           start = [
@@ -56,6 +56,6 @@
           ];
         };
       };
-    }
+    })
   ];
 }
