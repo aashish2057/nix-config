@@ -1,23 +1,15 @@
+vim.opt.sessionoptions:remove("blank")
+
 require("no-neck-pain").setup({
-	width = 138,
-	autocmds = {
-		disableOnLastBuffer = true,
-	},
-	buffers = {
-		wo = {
-			winbar = " ",
-		},
-	},
+	width = 108,
+	buffers = { wo = { statusline = " " } },
 })
 
 vim.api.nvim_create_autocmd("BufEnter", {
-	group = vim.api.nvim_create_augroup("OpenNoNeckPainOnFirstFile", { clear = true }),
-	callback = function(args)
-		local buftype = vim.bo[args.buf].buftype
-		local name = vim.api.nvim_buf_get_name(args.buf)
-		if buftype == "" and name ~= "" then
-			vim.cmd("NoNeckPain")
-			vim.api.nvim_del_augroup_by_name("OpenNoNeckPainOnFirstFile")
+	callback = function(event)
+		if vim.bo[event.buf].buftype == "" and event.file ~= "" then
+			vim.cmd.NoNeckPain()
+			return true
 		end
 	end,
 })

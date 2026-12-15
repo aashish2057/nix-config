@@ -1,6 +1,42 @@
 require("material").setup({
 	disable = { background = true },
 	plugins = { "blink", "mini", "noice" },
+	high_visibility = { lighter = true },
+	custom_highlights = function(colors)
+		local editor = colors.editor
+		local function mode(background)
+			return { fg = editor.contrast, bg = background, bold = true }
+		end
+
+		return {
+			NormalFloat = { link = "Normal" },
+			FloatBorder = { link = "LineNr" },
+			LineNr = { link = "Comment" },
+			Comment = { fg = editor.fg_dark },
+			CursorLineNr = { fg = editor.accent, bold = true },
+			PmenuSel = { fg = editor.title, bg = editor.selection, bold = true },
+
+			SnacksPickerMatch = { link = "Title" },
+			SnacksPickerPrompt = { link = "Title" },
+			SnacksPickerDir = { link = "Comment" },
+			SnacksPickerListCursorLine = { link = "PmenuSel" },
+			BlinkCmpMenu = { link = "NormalFloat" },
+			BlinkCmpMenuBorder = { link = "FloatBorder" },
+			BlinkCmpMenuSelection = { link = "PmenuSel" },
+			BlinkPairsOrange = { link = "Comment" },
+			BlinkPairsPurple = { link = "Keyword" },
+			BlinkPairsBlue = { link = "Special" },
+
+			MiniStatuslineFilename = { fg = editor.title, bg = editor.active, bold = true },
+			MiniStatuslineInactive = { link = "StatusLineNC" },
+			MiniStatuslineModeNormal = mode(editor.accent),
+			MiniStatuslineModeInsert = mode(colors.main.green),
+			MiniStatuslineModeVisual = mode(colors.main.purple),
+			MiniStatuslineModeCommand = mode(colors.main.yellow),
+			MiniStatuslineModeReplace = mode(colors.main.red),
+			MiniStatuslineModeOther = mode(colors.main.cyan),
+		}
+	end,
 })
 
 local styles = { dark = "deep ocean", light = "lighter" }

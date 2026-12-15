@@ -1,10 +1,8 @@
 require("snacks").setup({
 	picker = {
+		prompt = "› ",
 		matcher = {
 			frecency = true,
-		},
-		debug = {
-			scores = true,
 		},
 		sources = {
 			files = {

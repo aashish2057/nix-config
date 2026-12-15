@@ -14,6 +14,10 @@ opt.swapfile = false
 -- appearance
 opt.termguicolors = true
 opt.signcolumn = "yes"
+opt.cursorline = true
+opt.cursorlineopt = "number"
+opt.winborder = "rounded"
+opt.fillchars:append({ eob = " " })
 
 -- tabs
 opt.softtabstop = 4
