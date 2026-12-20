@@ -13,15 +13,15 @@
   versionCheckHook,
   writableTmpDirAsHomeHook,
 }: let
-  version = "2.1.341";
+  version = "2.1.353";
   sourceMap = {
     aarch64-darwin = {
       file = "claude-darwin-arm64.tar.gz";
-      hash = "sha256-mlBYxyMNiOL8+hliZBL1KjtnjVnY++/2ensJhHOVRO4=";
+      hash = "sha256-jiGZLz0/nD5+42l97WKcXMeUtuypBloWKlTngCDg9TQ=";
     };
     x86_64-linux = {
       file = "claude-linux-x64.tar.gz";
-      hash = "sha256-Uk/Hy+/1m3qGJjTzqr6VPzWXyMOB+rkuH/rwbhScSD8=";
+      hash = "sha256-W5xILtryQmqSO/4MGqVPV0LBu/fJEMrfIwV0rjhBytQ=";
     };
   };
   sourceInfo = sourceMap.${stdenvNoCC.hostPlatform.system} or (throw "Unsupported system: ${stdenvNoCC.hostPlatform.system}");
