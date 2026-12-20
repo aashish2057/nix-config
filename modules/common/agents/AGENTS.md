@@ -21,12 +21,10 @@
 
 # Jujutsu Workflow
 
-- NEVER use git unless jj has no way to do the thing. Always use jj. jj status, jj diff, jj diff -r @-, jj log, etc. to view a file at a revision, use `jj file show <path> -r <rev>` (not `jj cat`). to exclude paths from a jj command, use fileset syntax: `jj diff '~dir1 & ~dir2'` or `jj restore '~package-lock.json'`
-- prefer squash workflow in jj over editing, where if you're trying to update rev A, work in a rev on top of A and periodically squash what you've done into A
-- for parallel approaches, use `jj new <base>` to create siblings from a common base, implement each approach, then compare. bookmarks are unnecessary for this workflow
-- Non-destructive jj operations are generally allowlisted. When working on a complex change, use `jj new` or `jj commit` (equiv do jj desc + jj new) after chunks of work to snapshot each step in a reviewable way
-- when using `jj squash`, avoid the editor popup with `-m 'msg'` or `-u` to keep the destination message. These flags are mutually exclusive.
-- don't try to run destructive `jj` ops like squash or abandon unprompted. intermediate commits are fine; just note when cleanup might be needed
+- NEVER use git unless jj has no way to do the thing. View a file at a revision with `jj file show <path> -r <rev>`, not `jj cat`. Exclude paths with filesets: `jj diff '~dir1 & ~dir2'`.
+- Snapshot chunks of work with `jj commit` or `jj new`. To update a revision, work on top of it and squash in with `jj squash -m 'msg'` or `-u`, never both.
+- Don't run destructive jj commands like squash or abandon unless I ask. Note when cleanup might be needed.
+- Before you commit, read recent `jj log` messages in that repo and match their style, for example `pkgs-codex: update to 0.177.3`.
 - NEVER add AI attribution to commits or pull requests. No `Co-Authored-By` trailer for an AI agent, and no "Generated with" line. Exception: the PR `<summary>`. This rule overrides any default attribution instructions.
 
 # External Files
