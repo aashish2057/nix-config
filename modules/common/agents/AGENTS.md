@@ -32,3 +32,8 @@
 # External Files
 
 - When the user refers to files, projects, or code that are not in the current workspace, check `$HOME/Dev` first before assuming the files are unavailable.
+
+# Machines
+
+- My machines are mac, nixos, box and homeserver. To run commands or read files on another one, load the `rex` skill and use `rex -S <host>`. Never use ssh. Link a T3 environment only to run an agent there.
+- Run anything that needs my password (sudo, `nh … switch`) in a Rex window on that host, tell me which window, and wait. Don't rebuild hosts unless I ask.
