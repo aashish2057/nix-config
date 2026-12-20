@@ -3,7 +3,6 @@
     enable = true;
 
     casks = [
-      "ghostty"
       "obsidian"
       "flux-app"
       "appcleaner"
