@@ -7,7 +7,6 @@
 
   sharedContext = ./agents/AGENTS.md;
   sharedSkills = {
-    review = ./agents/review;
     socratic-tutor = ./agents/socratic-tutor;
     testing = ./agents/testing;
   };
