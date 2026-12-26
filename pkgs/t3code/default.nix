@@ -12,21 +12,21 @@
   writableTmpDirAsHomeHook,
 }: let
   pname = "t3code";
-  version = "0.1.17";
+  version = "0.1.18";
   repo = "https://github.com/pingdotgg/t3code";
 
   sourceMap = {
     x86_64-linux = {
       file = "T3-Code-x86_64.AppImage";
-      hash = "sha256-lbiapjqzGdylyBeXUNB9I7j7we4NUGkQHnpAmX6SacQ=";
+      hash = "sha256-djVZzTKDLRtku+Kf7s/ayzAKS8UbGieU4XfEWPHB9ow=";
       server = {
         file = "t3-${version}-linux-x64.tar.gz";
-        hash = "sha256-v09ftCfMxE2YD2eIQlL+vI809ZAqwHc0wcrCsrM/My4=";
+        hash = "sha256-8OEXyh/ZMZphYdtDL5nbf1HvJtWeHv213TAB6rl/dbI=";
       };
     };
     aarch64-darwin = {
       file = "T3-Code-${version}-arm64.dmg";
-      hash = "sha256-q3YV8fPQ3JG4NDjJqBeX9PTRys1229+NuUBFUwzctds=";
+      hash = "sha256-rvGDdYBFdAmqEbHV/0/cFAKG5w8ChxFFEudefY0kKt8=";
     };
   };
 
@@ -85,7 +85,7 @@
 
         # ffi-rs ships glibc and musl builds. Only the glibc build loads here, and
         # autoPatchelf cannot find a musl libc for the other one.
-        rm -r node_modules/@yuuang/ffi-rs-linux-x64-musl
+        rm -rf node_modules/@yuuang/ffi-rs-linux-x64-musl
         rm -r node_modules/@koromix/koffi-linux-x64/musl_x64
 
         mkdir -p $out/libexec/t3code $out/bin
