@@ -8,6 +8,7 @@
   autoPatchelfHook,
   makeBinaryWrapper,
   cloudflared,
+  nodejs,
   versionCheckHook,
   writableTmpDirAsHomeHook,
 }: let
@@ -95,6 +96,7 @@
         # cloudflared here it downloads its own for T3 Connect.
         makeWrapper $out/libexec/t3code/t3 $out/bin/t3 \
           --set-default T3CODE_CLOUDFLARED_PATH ${lib.getExe cloudflared} \
+          --suffix PATH : ${lib.makeBinPath [nodejs]} \
           --prefix LD_LIBRARY_PATH : ${lib.makeLibraryPath [stdenv.cc.cc.lib]}
 
         runHook postInstall
