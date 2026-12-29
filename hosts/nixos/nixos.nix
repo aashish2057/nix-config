@@ -17,7 +17,6 @@
   system.stateVersion = "25.05";
 
   agents = {
-    claude = true;
     codex = true;
   };
 

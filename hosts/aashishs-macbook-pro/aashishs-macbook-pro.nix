@@ -7,7 +7,6 @@
   profiles.desktop.enable = true;
 
   agents = {
-    claude = true;
     codex = true;
   };
 }

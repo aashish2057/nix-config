@@ -15,7 +15,6 @@
   services.tailscale.useRoutingFeatures = "server";
 
   agents = {
-    claude = true;
     codex = true;
   };
 }

@@ -20,7 +20,6 @@
   };
 in {
   options.agents = {
-    claude = lib.mkEnableOption "Claude Code";
     codex = lib.mkEnableOption "Codex";
   };
 
@@ -31,14 +30,6 @@ in {
           mcp = {
             enable = true;
             servers = mcpServers;
-          };
-
-          claude-code = lib.mkIf cfg.claude {
-            enable = true;
-            package = pkgs.callPackage ../../pkgs/claude-code {};
-            enableMcpIntegration = true;
-            context = sharedContext;
-            skills = sharedSkills;
           };
 
           codex = lib.mkIf cfg.codex {
