@@ -11,16 +11,6 @@
     testing = ./agents/testing;
   };
 
-  rule = action: resource: effect: {inherit action resource effect;};
-
-  opencodeSettings = {
-    permissions = [
-      (rule "external_directory" "$HOME/Dev/**" "allow")
-      (rule "websearch" "*" "allow")
-    ];
-    update = "disable";
-  };
-
   mcpServers = {
     superlogical = {
       url = "https://www.superlogical.com/rex/community-mcp";
@@ -28,33 +18,8 @@
       oauth = {};
     };
   };
-
-  oauthFieldNames = {
-    clientId = "client_id";
-    clientSecret = "client_secret";
-    callbackPort = "callback_port";
-    redirectUri = "redirect_uri";
-  };
-  opencodeMcpServers = lib.mapAttrs (_: server:
-    {
-      type = "remote";
-      inherit (server) url;
-    }
-    // lib.optionalAttrs (!server.enabled) {
-      disabled = true;
-    }
-    // lib.optionalAttrs (server.oauth != {}) {
-      oauth = lib.mapAttrs' (name: lib.nameValuePair (oauthFieldNames.${name} or name)) server.oauth;
-    })
-  mcpServers;
 in {
   options.agents = {
-    opencode = lib.mkOption {
-      type = lib.types.bool;
-      default = true;
-      description = "Whether to enable OpenCode.";
-    };
-
     claude = lib.mkEnableOption "Claude Code";
     codex = lib.mkEnableOption "Codex";
   };
@@ -66,19 +31,6 @@ in {
           mcp = {
             enable = true;
             servers = mcpServers;
-          };
-
-          opencode = lib.mkIf cfg.opencode {
-            enable = true;
-            package = pkgs.callPackage ../../pkgs/opencode {};
-            context = sharedContext;
-            skills = sharedSkills;
-            cli.theme.name = "ayu";
-            settings =
-              opencodeSettings
-              // lib.optionalAttrs (opencodeMcpServers != {}) {
-                mcp.servers = opencodeMcpServers;
-              };
           };
 
           claude-code = lib.mkIf cfg.claude {
