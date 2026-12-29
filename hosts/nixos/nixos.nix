@@ -17,7 +17,9 @@
   system.stateVersion = "25.05";
 
   agents = {
+    antigravity = true;
     codex = true;
+    pi = true;
   };
 
   hardware = {

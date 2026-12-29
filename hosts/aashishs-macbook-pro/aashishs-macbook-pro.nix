@@ -7,6 +7,8 @@
   profiles.desktop.enable = true;
 
   agents = {
+    antigravity = true;
     codex = true;
+    pi = true;
   };
 }

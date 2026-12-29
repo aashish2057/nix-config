@@ -15,6 +15,8 @@
   services.tailscale.useRoutingFeatures = "server";
 
   agents = {
+    antigravity = true;
     codex = true;
+    pi = true;
   };
 }
