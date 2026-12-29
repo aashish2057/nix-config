@@ -41,7 +41,7 @@
   }:
     nixpkgs.lib.nixosSystem {
       specialArgs = {
-        inherit username hostname system mnw nvim-nightly rex nixvirt bootvine;
+        inherit username hostname system self mnw nvim-nightly rex nixvirt bootvine;
         homedir = "/home/${username}";
       };
       modules = [

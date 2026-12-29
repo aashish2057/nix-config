@@ -1,17 +1,14 @@
 {
   config,
-  pkgs,
+  self,
   lib,
   ...
 }: {
-  config = lib.mkIf config.profiles.desktop.enable {
-    home-manager.sharedModules = [
-      {
-        programs.t3code = {
-          enable = true;
-          package = lib.mkDefault (pkgs.callPackage ../../pkgs/t3code {});
-        };
-      }
-    ];
-  };
+  nixpkgs.overlays = [self.overlays.t3code];
+
+  home-manager.sharedModules = [
+    {
+      programs.t3code.enable = lib.mkDefault config.profiles.desktop.enable;
+    }
+  ];
 }

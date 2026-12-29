@@ -3,6 +3,11 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
 
+    t3code-nixpkgs = {
+      url = "github:NixOS/nixpkgs/dc6ea0273c338051f4e9a3cbfc6f6525e1a04aa0";
+      flake = false;
+    };
+
     nix-darwin = {
       url = "github:nix-darwin/nix-darwin";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -66,6 +71,8 @@
       inherit nixpkgs home-manager nix-darwin self mnw nvim-nightly rex nixvirt bootvine lookout tree;
     };
   in {
+    overlays.t3code = import ./pkgs/t3code inputs.t3code-nixpkgs.outPath;
+
     darwinConfigurations = {
       Aashishs-MacBook-Pro = systems.mkDarwinSystem {
         hostname = "aashishs-macbook-pro";
